@@ -1,0 +1,26 @@
+docs/
+
+# Large data files
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle credentials
+.kaggle/
+
+# Report working copy
+report/report_draft.docx
+
+venv/
